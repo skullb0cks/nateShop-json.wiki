@@ -15,6 +15,7 @@ $.ajax(url, {
     "categoryId": "1",
     "themeId": "1",
     "page": "8",
+    "sortType": "recent",
     "detail": [
     	{
     		"itemId": "34",
