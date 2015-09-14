@@ -12,7 +12,7 @@ $.ajax(url, {
   "categoryId": 111,
   "title": "티셔츠",
   "depth": 2, //or 3
-  "sub": [
+  "subCategory": [
     {
       "name": "티셔츠",
       "categoryId": "91"
