@@ -11,7 +11,7 @@
         {
             "name": "스타일",
             "categoryId": "5",
-            "themeId": null
+            "themeId": null // 서브 카테고리가 있는 경우
         },
         {
             "name": "라이프",
