@@ -11,27 +11,33 @@ $.ajax(url, {
   "desc": "OK",
   "categoryId": 111,
   "title": "티셔츠",
+  "amount": 2222,
   "depth": 2, //or 3
   "subCategory": [
     {
       "name": "티셔츠",
-      "categoryId": "91"
+      "categoryId": "91",
+      "amount": 11
     },
     {
       "name": "원피스",
-      "categoryId": "92"
+      "categoryId": "92",
+      "amount": 12
     },
     {
       "name": "바지",
-      "categoryId": "93"
+      "categoryId": "93",
+      "amount": 12
     },
     {
       "name": "치마",
-      "categoryId": "94"
+      "categoryId": "94",
+      "amount": 13
     },
     {
       "name": "자켓",
-      "categoryId": "95"
+      "categoryId": "95",
+      "amount": 21
     }
   ]
 }
