@@ -5,7 +5,7 @@ $.ajax(url, {
    cid: '40', // 카테고리 ID
    tid: '1986',
    Type: 'L',
-   total: '10',
+   page: '1',
    sortType: 'recent', // 최신순 recent, 인기순 best
 })
 ```
