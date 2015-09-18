@@ -4,7 +4,6 @@ $.ajax(url, {
    tid: '222', // 테마 ID 없으면 서브 카테고리 아이템
    pid: '333', // 아이템 ID
    page: '9',
-   allPage: '20',
    sortType: 'recent' // 최신순 recent, 인기순 best
 })
 ```
@@ -16,6 +15,7 @@ $.ajax(url, {
     "categoryId": "1",
     "themeId": "1",
     "page": "8",
+    "allItem": "328",
     "sortType": "recent",
     "detail": [
     	{
