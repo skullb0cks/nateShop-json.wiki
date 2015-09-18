@@ -28,6 +28,7 @@ $.ajax(url, {
     		"summary": "일이삼사오육칠팔구십일이삼사오육칠팔구십일이삼사오육칠팔구십일이삼사오육칠팔구십",
     		"shopLink": "http://shopping.nate.com",
             "appName": "테스트앱",
+            "page": "8",
             "appLink": "http://with.gseshop.co.kr/jsp/jseis_withLGeshop.jsp?media=LDX&gourl=https://142272.api-04.com/serve?action=click&publisher_id=142272&site_id=55218&offer_id=290818&destination_id=179954&agency_id=636&my_campaign=mnate_shoppingtab_0318_pilgrim_a",
     		"imageUrl": "http://img.nate.com/shopping/product/2014/08/07/53e3427beb563.jpg"
     	},
@@ -41,6 +42,7 @@ $.ajax(url, {
             "summary": "2이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": "일이삼사오육칠팔 앱",
+            "page": "8",
             "appLink": "http://www.nate.com",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -54,6 +56,7 @@ $.ajax(url, {
             "summary": "3'삼총사' 김병수 감독, 시즌제 드라마…국내 처음 시도",
             "shopLink": "http://shopping.nate.com",
             "appName": "네이트 쇼핑앱",
+            "page": "8",
             "appLink": "http://www.nate.com",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -68,6 +71,7 @@ $.ajax(url, {
             "summary": "4이제훈, 전역 복귀 드라마 '비밀의 문' 촬영 어땠나 보니",
             "shopLink": "http://shopping.nate.com",
             "appName": "11번가 앱",
+            "page": "8",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -81,6 +85,7 @@ $.ajax(url, {
             "summary": "5이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": "11번가 앱",
+            "page": "8",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -94,6 +99,7 @@ $.ajax(url, {
             "summary": "6이미지를 통해 한자를 익히는 학습 만화 『",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -107,6 +113,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -120,6 +127,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -133,6 +141,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": "GS 앱",
+            "page": "8",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -146,6 +155,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": "옥션 앱",
+            "page": "8",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -159,6 +169,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": "티몬 앱",
+            "page": "8",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -172,6 +183,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -185,6 +197,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -198,6 +211,7 @@ $.ajax(url, {
             "summary": "이국적인 느낌의 에스닉 패턴은 푸른 잔디 위에 세팅했을 때 빛을 발한다. 본래 실내용으로 출시됐지만 천연 원목으로 제작한 나무봉과 견고한 패브릭 덕분에 야외설치도 가능해",
             "shopLink": "http://shopping.nate.com",
             "appName": null,
+            "page": "8",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         }
