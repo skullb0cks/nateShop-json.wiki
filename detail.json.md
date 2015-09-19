@@ -3,7 +3,7 @@ $.ajax(url, {
    cid: '111' // 카테고리 ID
    tid: '222', // 테마 ID 없으면 서브 카테고리 아이템
    pid: '333', // 아이템 ID
-   page: '9',
+   page: '9', // 디테일에서 시작된 페이지는 page 를 전달 못함
    sortType: 'recent' // 최신순 recent, 인기순 best
 })
 ```
