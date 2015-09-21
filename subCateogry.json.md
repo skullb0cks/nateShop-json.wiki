@@ -15,6 +15,11 @@ $.ajax(url, {
   "depth": 2, //or 3,
   "topCategoryId": 12, //depth가3일경우필요
   "subCategory": [
+    { //depth가3일경우필요
+      "name": "전체",
+      "categoryId": "22",
+      "amount": 234
+    },
     {
       "name": "티셔츠",
       "categoryId": "91",
