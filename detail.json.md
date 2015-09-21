@@ -3,7 +3,7 @@ $.ajax(url, {
    cid: '111' // 카테고리 ID
    tid: '222', // 테마 ID 없으면 서브 카테고리 아이템
    pid: '333', // 아이템 ID
-   page: '9', // 디테일에서 시작된 페이지는 page 를 전달 못함
+   page: '8', // 디테일에서 시작된 페이지는 page 를 전달 못함
    sortType: 'recent' // 최신순 recent, 인기순 best
 })
 ```
@@ -29,7 +29,7 @@ $.ajax(url, {
     		"shopLink": "http://shopping.nate.com",
             "appName": "테스트앱",
             "page": "8",
-            "index": "81",
+            "index": "71",
             "appLink": "http://with.gseshop.co.kr/jsp/jseis_withLGeshop.jsp?media=LDX&gourl=https://142272.api-04.com/serve?action=click&publisher_id=142272&site_id=55218&offer_id=290818&destination_id=179954&agency_id=636&my_campaign=mnate_shoppingtab_0318_pilgrim_a",
     		"imageUrl": "http://img.nate.com/shopping/product/2014/08/07/53e3427beb563.jpg"
     	},
@@ -44,7 +44,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "일이삼사오육칠팔 앱",
             "page": "8",
-            "index": "82",
+            "index": "72",
             "appLink": "http://www.nate.com",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -59,7 +59,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "네이트 쇼핑앱",
             "page": "8",
-            "index": "83",
+            "index": "73",
             "appLink": "http://www.nate.com",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -75,7 +75,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "11번가 앱",
             "page": "8",
-            "index": "84",
+            "index": "74",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -90,7 +90,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "11번가 앱",
             "page": "8",
-            "index": "85",
+            "index": "75",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -105,7 +105,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": null,
             "page": "8",
-            "index": "86",
+            "index": "76",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -120,7 +120,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": null,
             "page": "8",
-            "index": "87",
+            "index": "77",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -135,7 +135,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": null,
             "page": "8",
-            "index": "88",
+            "index": "78",
             "appLink": null,
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -150,7 +150,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "GS 앱",
             "page": "8",
-            "index": "89",
+            "index": "79",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         },
@@ -165,7 +165,7 @@ $.ajax(url, {
             "shopLink": "http://shopping.nate.com",
             "appName": "옥션 앱",
             "page": "8",
-            "index": "90",
+            "index": "80",
             "appLink": "http://www.11st.co.kr",
             "imageUrl": "../img/@tmp4.jpg"
         }
