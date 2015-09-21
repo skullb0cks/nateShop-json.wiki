@@ -13,7 +13,7 @@ $.ajax(url, {
   "title": "티셔츠",
   "amount": 2222,
   "depth": 2, //or 3,
-  "topCategoryId": "12", //depth가3일경우필요
+  "topCategoryId": 12, //depth가3일경우필요
   "subCategory": [
     {
       "name": "티셔츠",
