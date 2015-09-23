@@ -11,7 +11,13 @@
         {
             "name": "스타일",
             "categoryId": "5",
-            "themeId": null // 서브 카테고리가 있는 경우
+            "themeId": null, // 서브 카테고리가 있는 경우
+            "subCategory": [
+                 {
+                     "id": 23,
+                     "name": "원피스"
+                 }    
+            ]
         },
         {
             "name": "라이프",
