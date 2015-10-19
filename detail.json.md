@@ -16,6 +16,7 @@ $.ajax(url, {
     "themeId": "1",
     "page": "8",
     "allItem": "328",
+    "allPages": "20",
     "sortType": "recent",
     "detail": [
     	{
